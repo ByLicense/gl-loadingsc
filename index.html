@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+</head>
+<body>
+    <video autoplay muted loop id="bg-video">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="music-hud">
+        <div class="music-info">
+            <p id="song-name"></p>
+            <small>Müziği durdurmak için SPACE</small>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="load-text">YÜKLENİYOR <span id="percent">0%</span></div>
+        <div class="progress-container">
+            <div class="progress-bar" id="bar"></div>
+        </div>
+    </div>
+
+    <audio id="bg-audio" src="music.mp3" autoplay loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
