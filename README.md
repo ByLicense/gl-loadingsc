@@ -2,7 +2,7 @@
 
 ## Credits
 
-Created by **ByLicense**  
+Created by **Magnasium**  
 Free to use, edit and share.
 
 Credits are appreciated but not required.
